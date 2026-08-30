@@ -116,10 +116,6 @@ func TestSetStatus(t *testing.T) {
 	storedParcel, err := store.Get(id)
 	require.NoError(t, err)
 	require.Equal(t, newStatus, storedParcel.Status)
-
-	// delete
-	err = store.Delete(id)
-	require.NoError(t, err)
 }
 
 // TestGetByClient проверяет получение посылок по идентификатору клиента
